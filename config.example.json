@@ -1,0 +1,25 @@
+{
+  "targets": [
+    {
+      "name": "SQL ERP (NAS principal)",
+      "path": "\\\\nas01\\respaldos\\sql",
+      "filter": "*.bak",
+      "maxAgeHours": 26,
+      "minSizeMB": 500
+    },
+    {
+      "name": "Servidor de archivos",
+      "path": "\\\\nas01\\respaldos\\archivos",
+      "filter": "*.vbk",
+      "maxAgeHours": 26,
+      "minSizeMB": 1024
+    },
+    {
+      "name": "Copia en OneDrive",
+      "path": "%USERPROFILE%\\OneDrive - Contoso\\Respaldos",
+      "filter": "*.zip",
+      "maxAgeHours": 50,
+      "recurse": true
+    }
+  ]
+}
